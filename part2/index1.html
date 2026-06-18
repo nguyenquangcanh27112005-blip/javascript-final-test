@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Quản Lý Sinh Viên</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>QUẢN LÝ SINH VIÊN</h1>
+
+    <input
+            type="text"
+            id="studentName"
+            placeholder="Nhập tên sinh viên">
+
+    <button onclick="addStudent()">
+        Thêm
+    </button>
+
+    <button onclick="sortStudents()">
+        Sắp xếp A-Z
+    </button>
+
+    <br><br>
+
+    <input
+            type="text"
+            id="searchInput"
+            placeholder="Tìm kiếm">
+
+    <button onclick="searchStudent()">
+        Tìm kiếm
+    </button>
+
+    <hr>
+
+    <ul id="studentList"></ul>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
